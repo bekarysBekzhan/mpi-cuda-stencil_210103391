@@ -1,0 +1,95 @@
+{
+  "github_username": "bekarysBekzhan",
+  "gpu_uuid": "GPU-1313a3e4-3446-06ac-98ec-1a5185862fc3",
+  "instance_seed": 3980613842265385594,
+  "mpi_size": 4,
+  "process_grid": [
+    2,
+    2
+  ],
+  "local_padded_shape": [
+    258,
+    258
+  ],
+  "grid_global": [
+    512,
+    512
+  ],
+  "dx": 0.001949317738791423,
+  "lam": 0.15,
+  "kappa_max": 0.23999978407007844,
+  "dt_max": 3.958169859912641e-06,
+  "dt": 3.1665358879301133e-06,
+  "cfl_fraction": 0.8,
+  "steps": 400,
+  "energy_trace_serialized": [
+    {
+      "step": 0,
+      "energy": 0.10941693296703163,
+      "l2_residual": 0.0
+    },
+    {
+      "step": 100,
+      "energy": 0.10941278169811065,
+      "l2_residual": 0.018384660225599973
+    },
+    {
+      "step": 200,
+      "energy": 0.10940874891863234,
+      "l2_residual": 0.017715076518217774
+    },
+    {
+      "step": 300,
+      "energy": 0.1094048204524952,
+      "l2_residual": 0.017090696103069063
+    },
+    {
+      "step": 400,
+      "energy": 0.10940098838392956,
+      "l2_residual": 0.0165070513101753
+    }
+  ],
+  "energy_trace_overlapped": [
+    {
+      "step": 0,
+      "energy": 0.10941693296703163,
+      "l2_residual": 0.0
+    },
+    {
+      "step": 100,
+      "energy": 0.10941278169811065,
+      "l2_residual": 0.018384660225599973
+    },
+    {
+      "step": 200,
+      "energy": 0.10940874891863234,
+      "l2_residual": 0.017715076518217774
+    },
+    {
+      "step": 300,
+      "energy": 0.1094048204524952,
+      "l2_residual": 0.017090696103069063
+    },
+    {
+      "step": 400,
+      "energy": 0.10940098838392956,
+      "l2_residual": 0.0165070513101753
+    }
+  ],
+  "max_abs_diff_serialized_vs_overlapped": 0.0,
+  "timings": {
+    "serialized_ms": 1222.4232010000833,
+    "overlapped_ms": 1535.4766840000593,
+    "serialized_cuda_event_ms": 1222.22802734375,
+    "overlapped_cuda_event_ms": 1535.3974609375,
+    "overlap_gain_pct": -25.609255677073385
+  },
+  "ptx_counts": {
+    "st.shared.f64": 5,
+    "ld.shared.f64": 5,
+    "bar.sync": 1,
+    "st.shared_total": 5,
+    "ld.shared_total": 5
+  },
+  "field_gather_calls": 0
+}
